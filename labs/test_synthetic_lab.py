@@ -1,6 +1,7 @@
 """New AI-assisted offline synthetic regression example; not recovered research evidence."""
 import unittest
 
+
 def eligible_for_publication(record):
     return all(record.get(k) is True for k in (
         "scope_confirmed","reproduced","impact_validated","disclosure_authorized","redacted"))
